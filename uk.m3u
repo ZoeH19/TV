@@ -8,17 +8,17 @@ http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
 #EXTINF:-1 tvg-chno="4" tvg-id="Channel4North.uk" tvg-name="Channel 4" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/ch4-epg.png" group-title="Main channels",Channel 4
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-chno="5" tvg-id="5.uk" tvg-name="Channel 5" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/ch5-epg.png" group-title="Main channels",Channel 5
-http://45.153.35.210:8000/play/UK_channel_5_sd/index.m3u8
+http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
 #EXTINF:-1 tvg-chno="6" tvg-id="ITV2.uk" tvg-name="ITV2" tvg-logo="https://i.imgur.com/Ji65OXG.png" group-title="Main channels",ITV2
-http://45.14.84.37/itv2/index.m3u8
+http://85.237.89.70:9590/uk-s/ITV-2/index.m3u8
 #EXTINF:-1 tvg-chno="7" tvg-id="BBCThreeHD.uk" tvg-name="BBC Three" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/bbc3-epg.png" group-title="Main channels",BBC Three
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_three_hd/pc_hd_abr_v2.m3u8
 #EXTINF:-1 tvg-chno="8" tvg-id="BBCFourHD.uk" tvg-name="BBC Four" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/BBC_Four_logo_2021.svg/500px-BBC_Four_logo_2021.svg.png" group-title="Main channels",BBC Four
 https://vs-hls-pushb-uk-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_four_hd/iptv_hd_abr_v1.m3u8
 #EXTINF:-1 tvg-chno="9" tvg-id="ITV3.uk" tvg-name="ITV3" tvg-logo="https://i.imgur.com/vYNyYGx.png" group-title="Main channels",ITV3
-http://45.14.84.37/itv3/index.m3u8
+http://85.237.89.70:9590/uk-s/ITV-3/index.m3u8
 #EXTINF:-1 tvg-chno="10" tvg-id="ITV4.uk" tvg-name="ITV4" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/57/ITV4_logo_%282022%29.svg/500px-ITV4_logo_%282022%29.svg.png" group-title="Main channels",ITV4
-http://45.14.84.37/itv4/index.m3u8
+http://85.237.89.70:9590/uk-s/ITV-4/index.m3u8
 #EXTINF:-1 tvg-chno="11" tvg-id="E4.uk" tvg-name="E4" tvg-logo="https://experiencersinternational.github.io/tvsetup/tvg-ico/e4-epg.png" group-title="Main channels",E4
 http://94.130.33.171:8089/27/index.m3u8
 #EXTINF:-1 tvg-chno="12" tvg-id="UAndDave.uk" tvg-name="U&Dave" group-title="Main channels",U&Dave
@@ -109,8 +109,8 @@ https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e
 https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
 #EXTINF:-1 tvg-chno="121" tvg-id="5ad8d796e738977e2c31094a" tvg-name="World Poker Tour" tvg-logo="https://images.pluto.tv/channels/5ad8d796e738977e2c31094a/colorLogoPNG.png" group-title="Sport",World Poker Tour
 https://jmp2.uk/plu-5ad8d796e738977e2c31094a.m3u8
-#EXTINF:-1 tvg-chno="200" tvg-id="Film4.uk" tvg-name="Film4 (DASH)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/53/Film4_logo_2018.svg/805px-Film4_logo_2018.svg.png" group-title="Films",Film4 (DASH)
-https://viamotionhsi.netplus.ch/live/eds/film4/browser-dash/film4.mpd
+#EXTINF:-1 tvg-chno="200" tvg-id="Film4.uk" tvg-name="Film4 (HLS)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/53/Film4_logo_2018.svg/805px-Film4_logo_2018.svg.png" group-title="Films",Film4 (HLS)
+https://netplus.zappr.stream/film4.m3u8
 #EXTINF:-1 tvg-chno="201" tvg-id="GreatMovies.uk" tvg-name="GREAT! Movies" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png" group-title="Films",GREAT! Movies
 https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8
 #EXTINF:-1 tvg-chno="202" tvg-id="GREATromance.uk" tvg-name="GREAT! Romance" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3643.png" group-title="Films",GREAT! Romance
