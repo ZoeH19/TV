@@ -110,7 +110,7 @@ https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
 #EXTINF:-1 tvg-chno="121" tvg-id="5ad8d796e738977e2c31094a" tvg-name="World Poker Tour" tvg-logo="https://images.pluto.tv/channels/5ad8d796e738977e2c31094a/colorLogoPNG.png" group-title="Sport",World Poker Tour
 https://jmp2.uk/plu-5ad8d796e738977e2c31094a.m3u8
 #EXTINF:-1 tvg-chno="200" tvg-id="Film4.uk" tvg-name="Film4" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/53/Film4_logo_2018.svg/805px-Film4_logo_2018.svg.png" group-title="Films",Film4
-https://viamotionhsi.netplus.ch/live/eds/film4/browser-HLS8/film4.m3u8
+http://edge01.cdn.omxx.net/live/en/uk/unit/film_4/index.m3u8
 #EXTINF:-1 tvg-chno="201" tvg-id="GreatMovies.uk" tvg-name="GREAT! Movies" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3709.png" group-title="Films",GREAT! Movies
 https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8
 #EXTINF:-1 tvg-chno="202" tvg-id="GREATromance.uk" tvg-name="GREAT! Romance" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb3643.png" group-title="Films",GREAT! Romance
